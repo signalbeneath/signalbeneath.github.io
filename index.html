@@ -45,10 +45,10 @@ h3{font-size:clamp(24px,3vw,34px);line-height:1.2;margin-bottom:12px}
 .lead{font-size:19px;line-height:1.6;color:var(--pale);max-width:760px}
 .video{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;margin:6px 0 18px;background:#000}
 .video img,.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
-.play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;cursor:pointer;background:none;border:0}
+.play{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:flex-end;padding:16px;cursor:pointer;background:none;border:0}
 a.video:hover .play>span{background:rgba(63,208,212,.25)}
-.play span{width:86px;height:86px;border-radius:50%;background:rgba(5,11,20,.72);border:2px solid var(--teal);display:flex;align-items:center;justify-content:center}
-.play span::after{content:"";margin-left:6px;border-left:24px solid var(--teal);border-top:15px solid transparent;border-bottom:15px solid transparent}
+.play span{width:64px;height:64px;border-radius:50%;background:rgba(5,11,20,.78);border:2px solid var(--teal);display:flex;align-items:center;justify-content:center}
+.play span::after{content:"";margin-left:5px;border-left:18px solid var(--teal);border-top:11px solid transparent;border-bottom:11px solid transparent}
 .meta{color:var(--pale);font-size:15px}
 .labels{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:10px}
 .lab{display:flex;gap:14px;align-items:center;font-size:17px;color:var(--pale)}
@@ -113,7 +113,7 @@ footer a{margin:0 10px}
 <div class="lab"><span class="badge r">REPORTED</span>A named outlet reports it</div>
 <div class="lab"><span class="badge i">INFERENCE</span>Our reading of the evidence</div>
 <div class="lab"><span class="badge u">UNVERIFIED</span>No source yet</div>
-<div class="lab"><span class="badge h">HYPOTHETICAL</span>An imagined scenario, used to explain</div>
+<div class="lab"><span class="badge h">HYPOTHETICAL</span>An imagined scenario</div>
 </div>
 <div class="ctas left"><a class="cta" href="https://www.youtube.com/@TheSignalBeneathAI?sub_confirmation=1">Subscribe for the next investigation</a></div>
 </section>
