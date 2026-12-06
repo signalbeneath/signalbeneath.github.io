@@ -56,6 +56,8 @@ a.video:hover .play>span{background:rgba(63,208,212,.25)}
 .c{background:var(--teal)}.r{background:var(--amber)}.i{background:var(--violet)}.u{background:var(--red)}.h{background:#EC78B2}
 .older{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:24px;align-items:center}
 .older .video{margin:0}
+.older .play{display:none}
+@media (max-width:640px){.play{padding:4px}.play span{width:32px;height:32px;border-width:1.5px}.play span::after{margin-left:3px;border-left-width:10px;border-top-width:6px;border-bottom-width:6px}}
 .older h3{font-size:clamp(20px,2.4vw,26px)}
 @media (max-width:720px){.older{grid-template-columns:1fr}}
 footer{padding:30px 0 60px;color:var(--pale);font-size:14px;text-align:center}
@@ -76,23 +78,45 @@ footer a{margin:0 10px}
 <div class="rule"></div>
 <svg class="pulse" viewBox="0 0 560 70" aria-hidden="true"><path d="M0 35 H230 L246 15 L265 60 L284 8 L301 52 L314 35 H560" fill="none" stroke="#3FD0D4" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/></svg>
 <p>The headlines are only the beginning.</p>
-<div class="ctas"><a class="cta" href="https://www.youtube.com/watch?v=BQkB0-BTVm4">Watch the latest investigation</a><a class="cta ghost" href="https://www.youtube.com/@TheSignalBeneathAI?sub_confirmation=1">Subscribe on YouTube</a></div>
+<div class="ctas"><a class="cta" href="https://www.youtube.com/watch?v=Vp3cDtH0X_8">Watch the latest investigation</a><a class="cta ghost" href="https://www.youtube.com/@TheSignalBeneathAI?sub_confirmation=1">Subscribe on YouTube</a></div>
 </div>
 
 <section id="latest" class="glass card">
 <h2>LATEST INVESTIGATION</h2>
-<h3>Bitcoin's Real Crisis: When Ownership Is No Longer Proof</h3>
-<a class="video" href="https://www.youtube.com/watch?v=BQkB0-BTVm4" aria-label="Watch episode 002 on YouTube">
-<img src="assets/ep002-thumb.jpg" alt="6,000,000 bitcoin exposed. Who owns them?">
+<h3>The AI Labs Found Weaknesses in Internet Cryptography. Now Bitcoin's Earliest Coins Are Moving.</h3>
+<a class="video" href="https://www.youtube.com/watch?v=Vp3cDtH0X_8" aria-label="Watch episode 004 on YouTube">
+<img src="assets/ep004-thumb.jpg" alt="2 AI labs. What did they find? A joint statement stamped found.">
 <span class="play"><span></span></span>
 </a>
-<p class="lead">In May 2026, Glassnode measured 6.04 million bitcoin, 30.2% of issued supply, sitting behind public keys already visible on the blockchain. If the mathematics behind Bitcoin's signatures weakens, a valid signature may no longer prove who owns the coins. This episode separates exposure from theft, walks through the upgrade proposals on the table, and lays out the hard choice they force.</p>
-<div class="ctas left"><a class="cta" href="https://www.youtube.com/watch?v=BQkB0-BTVm4">Watch on YouTube</a><a class="cta ghost" href="https://www.youtube.com/@TheSignalBeneathAI?sub_confirmation=1">Subscribe</a></div>
+<p class="lead">On December 5, 2026, OpenAI and Anthropic said in a joint statement that their researchers separately found weaknesses in the mathematics beneath some internet cryptography while testing unreleased models. They named no algorithm and are keeping their methods private. The same week, Binance announced a cold-wallet move, River reportedly began moving about 32,231 BTC, and bitcoin mined in 2009 and 2010 moved for the first time. This episode reads the statement closely and follows the people acting on it.</p>
+<div class="ctas left"><a class="cta" href="https://www.youtube.com/watch?v=Vp3cDtH0X_8">Watch on YouTube</a><a class="cta ghost" href="https://www.youtube.com/@TheSignalBeneathAI?sub_confirmation=1">Subscribe</a></div>
 </section>
 
 <section id="earlier" class="glass card">
 <h2>EARLIER INVESTIGATIONS</h2>
 <div class="older">
+<a class="video" href="https://www.youtube.com/watch?v=yNqLr4o4n1g" aria-label="Watch episode 003 on YouTube">
+<img src="assets/ep003-thumb.jpg" alt="March 15, 2027. Are you late? A calendar stamped deadline.">
+<span class="play"><span></span></span>
+</a>
+<div>
+<p class="meta">Episode 003</p>
+<h3>They're Replacing the Internet's Locks, and You're Already Late</h3>
+<p class="lead" style="font-size:17px">Chrome and Edge set March 15, 2027 to stop trusting one kind of elliptic-curve key (ECDSA P-256) in certificate authorities. Not all encryption stops that day, and no practical break has been shown, but the people who run digital trust are moving faster.</p>
+</div>
+</div>
+<div class="older" style="margin-top:28px">
+<a class="video" href="https://www.youtube.com/watch?v=BQkB0-BTVm4" aria-label="Watch episode 002 on YouTube">
+<img src="assets/ep002-thumb.jpg" alt="6,000,000 bitcoin exposed. Who owns them?">
+<span class="play"><span></span></span>
+</a>
+<div>
+<p class="meta">Episode 002</p>
+<h3>Bitcoin's Real Crisis: When Ownership Is No Longer Proof</h3>
+<p class="lead" style="font-size:17px">In May 2026, Glassnode measured 6.04 million bitcoin, 30.2% of issued supply, sitting behind public keys already visible on the blockchain. If the mathematics behind Bitcoin's signatures weakens, a valid signature may no longer prove who owns the coins.</p>
+</div>
+</div>
+<div class="older" style="margin-top:28px">
 <a class="video" href="https://www.youtube.com/watch?v=NqUUGNv9nuQ" aria-label="Watch episode 001 on YouTube">
 <img src="assets/ep001-thumb.jpg" alt="This is not a drill. December 2026.">
 <span class="play"><span></span></span>
